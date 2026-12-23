@@ -88,9 +88,9 @@ def calculate_moment_tensor(magnitude, strike, dip, rake, depth, distance,
     δ = np.radians(dip)
     λ = np.radians(rake)
 
-    Mrr = -M0 * np.sin(2*δ) * np.sin(λ)
-    Mtt =  M0 * ( np.sin(δ)*np.cos(λ)*np.sin(2*ϕ) + np.sin(2*δ)*np.sin(λ)*(np.sin(ϕ)**2) )
-    Mpp = -M0 * ( np.sin(δ)*np.cos(λ)*np.sin(2*ϕ) - np.sin(2*δ)*np.sin(λ)*(np.cos(ϕ)**2) )
+    Mrr =  M0 * np.sin(2*δ) * np.sin(λ)
+    Mtt = -M0 * (np.sin(δ)*np.cos(λ)*np.sin(2*ϕ) + np.sin(2*δ)*np.sin(λ)*np.sin(ϕ)**2)
+    Mpp =  M0 * (np.sin(δ)*np.cos(λ)*np.sin(2*ϕ) - np.sin(2*δ)*np.sin(λ)*np.cos(ϕ)**2)
     Mrt = -M0 * ( np.cos(δ)*np.cos(λ)*np.cos(ϕ) + np.cos(2*δ)*np.sin(λ)*np.sin(ϕ) )
     Mrp =  M0 * ( np.cos(δ)*np.cos(λ)*np.sin(ϕ) - np.cos(2*δ)*np.sin(λ)*np.cos(ϕ) )
     Mtp = -M0 * ( np.sin(δ)*np.cos(λ)*np.cos(2*ϕ) + 0.5*np.sin(2*δ)*np.sin(λ)*np.sin(2*ϕ) )
