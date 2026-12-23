@@ -10,8 +10,8 @@ from areswave.PSO import create_cost_function, run_pso_with_restarts, plot_resul
 event_id = 'mqs2021qpls'
 latitude, longitude, distance, depth = -22.8, -100.7, 146.3, 30
 magnitude = 4.3
-time_p = UTCDateTime("2021-08-25T03:48:20")
-time_s = UTCDateTime("2021-08-25T04:00:47")
+time_p = UTCDateTime("2021-08-25T03:49:02")
+time_s = UTCDateTime("2021-08-25T04:03:19")
 centroid_time = UTCDateTime("2021-08-25T03:32:20")
 initial_mt = MomentTensor(Mrr=-2.8e20, Mrt=-1.9e20, Mrp=-1.3e20, Mtt=-1.4e20, Mtp=-5.3e20, Mpp=1.8e20)
 
