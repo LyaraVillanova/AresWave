@@ -9,7 +9,7 @@ event_id = 'mqs2021qpls'
 latitude, longitude, distance, depth = -22.8, -100.7, 146.3, 30
 magnitude = 4.3
 time_p = UTCDateTime("2021-08-25T03:49:02")
-time_s = UTCDateTime("2021-08-25T04:00:39")
+time_s = UTCDateTime("2021-08-25T04:03:19")
 centroid_time = UTCDateTime("2021-08-25T03:32:20")
 Mrr, Mrt, Mrp, Mtt, Mtp, Mpp = -2.8e20, -1.9e20, -1.3e20, -1.4e20, -5.3e20, 1.8e20
 stations = [Station(name='ELYSE', network='XB', latitude=4.502384, longitude=135.623447)]
